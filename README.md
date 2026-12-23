@@ -1,0 +1,4 @@
+ <h1>Red Bull clone projesi </h1>
+ <p>Bu proje, Oracle Red Bull Racing teması etrafında kurgulanmış, HTML, CSS ve Bootstrap kullanılarak geliştirilmiş modern ve duyarlı (responsive) bir Formula 1 tanıtım web sitesi klonudur. Üst kısımda lacivert tonlarında bir navigasyon çubuğu ve gece yarış atmosferini yansıtan tam ekran kahraman (hero) alanı yer alırken; devam eden bölümlerde takım bilgileri, açılır-kapanır (akordiyon) sıkça sorulan sorular, Grand Prix takvimi tablosu ve sosyal medya bağlantıları ile telif hakkı notunu içeren kapsamlı bir alt bilgi (footer) alanı sunulur. Bootstrap'in grid sistemi ve bileşenleri sayesinde masaüstü ile mobil ekranlarda düzenli bir yerleşim sağlanırken, özel CSS dokunuşlarıyla takımın kırmızı-lacivert kimliği öne çıkarılmıştır</p>
+ <h3>açıklamalı ekran kaydı</h3>
+   <img src="img/Kayıt 2026-12-23 114425.gif" alt="">
